@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/madhav5285/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/madhav5285/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/madhav5285/leetcode-solutions/tree/master/0055-jump-game) |
+| [0078-subsets](https://github.com/madhav5285/leetcode-solutions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/madhav5285/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0169-majority-element](https://github.com/madhav5285/leetcode-solutions/tree/master/0169-majority-element) |
 | [0304-range-sum-query-2d-immutable](https://github.com/madhav5285/leetcode-solutions/tree/master/0304-range-sum-query-2d-immutable) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/madhav5285/leetcode-solutions/tree/master/0078-subsets) |
 | [0832-flipping-an-image](https://github.com/madhav5285/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/madhav5285/leetcode-solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Counting
@@ -321,4 +323,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/madhav5285/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/madhav5285/leetcode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
